@@ -10,6 +10,7 @@
         "target": "ES6",
         "lib": ["DOM"],
         "resolveJsonModule": true,
+        "types": ["node"]
     },
     "compileOnSave": true,
     "include": ["src", ".eslintrc.cjs", "webpack.config.ts"]

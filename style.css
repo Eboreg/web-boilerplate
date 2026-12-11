@@ -19,3 +19,24 @@ body {
         color: black;
     }
 }
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.timeline .group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.timeline .group .line {
+    border: 1px solid gray;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5px 10px;
+}

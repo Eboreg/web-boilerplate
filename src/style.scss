@@ -1,0 +1,76 @@
+html {
+    color-scheme: dark;
+}
+
+body {
+    background-color: #1b1e20;
+    box-sizing: border-box;
+    color: white;
+    font-family: sans-serif;
+}
+
+@media (prefers-color-scheme: light) {
+    html {
+        color-scheme: light;
+    }
+
+    body {
+        background-color: white;
+        color: black;
+    }
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    position: relative;
+    padding-top: 2.5rem;
+
+    .group {
+        .group-title {
+            margin: 0 0 1rem 0;
+        }
+
+        .lines {
+            position: relative;
+            height: 12rem;
+
+            .line {
+                border-radius: 5px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                position: absolute;
+                top: 0;
+
+                .line-title {
+                    padding: 5px 10px;
+                    white-space: nowrap;
+                }
+            }
+        }
+
+        &.red .line {
+            background-color: darkred;
+        }
+        &.yellow .line {
+            background-color: darkgoldenrod;
+        }
+        &.blue .line {
+            background-color: darkblue;
+        }
+    }
+}
+
+.scale {
+    display: flex;
+    height: 100%;
+    position: absolute;
+
+    .legend {
+        border-left: 1px solid darkgray;
+        padding-left: 10px;
+        width: 489px;
+    }
+}
